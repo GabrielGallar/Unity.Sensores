@@ -23,6 +23,13 @@ Segunda práctica de interfaces multimodales de la asignatura "Interfaces Inteli
 
 - Documentar los resultados: completar el README incluyendo las mediciones de ambos lugares y las diferencias observadas entre ellas.
 
+MEDIDAS LABORATORIO
+<img width="2232" height="1080" alt="LaboratorioM" src="https://github.com/user-attachments/assets/5136f130-5d1a-4cec-ad23-5c44993e7b26" />
+
+MEDIDAS JARDINES
+<img width="2238" height="1080" alt="JardinesM" src="https://github.com/user-attachments/assets/a3c38a52-1d97-420d-8edf-a471ee5905a3" />
+
+
 ## Hitos Ejercicio2 (ControladorPersonaje.cs)
 - Preparar el proyecto en Unity: importar el personaje Female Warrior Assassin, configurar la escena y preparar la aplicación para Android.
 
